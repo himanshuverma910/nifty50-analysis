@@ -13,3 +13,4 @@ Compares return and risk of 10 Nifty 50 stocks across 5 sectors (2023-2025).
 
 ## Limitation
 Only 2 stocks per sector, so results do not represent whole sectors.
+- Sun Pharma had the best return/risk ratio (4.23), ahead of ONGC (3.10) despite ONGC's higher return.
